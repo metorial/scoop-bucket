@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/metorial/cli/releases/download/v0.2.0/metorial_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/metorial/cli/releases/download/v0.3.1/metorial_0.3.1_windows_amd64.zip",
             "bin": [
                 "metorial.exe"
             ],
-            "hash": "6d32bcfb13cf8fd38187b48c07d5f2508de814308954244af69ae9a348113288"
+            "hash": "57c65c2a26b2adc6be07d0d7c63d7c4ee20cf389b4cbbe044b13af1ccdb4f9a4"
         },
         "arm64": {
-            "url": "https://github.com/metorial/cli/releases/download/v0.2.0/metorial_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/metorial/cli/releases/download/v0.3.1/metorial_0.3.1_windows_arm64.zip",
             "bin": [
                 "metorial.exe"
             ],
-            "hash": "0f925f9c3aa715a91549dffbf2eb9b5cedb64a3c544750f68add903526698bbf"
+            "hash": "d436ce42420367174d63db406d94b0c81abdcb4307cbb111f6aab7e44e278cd3"
         }
     },
     "homepage": "https://metorial.com",
